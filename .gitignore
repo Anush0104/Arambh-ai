@@ -1,0 +1,26 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Training datasets and raw text
+data/
+*.parquet
+*.jsonl
+chat_dataset.json
+input.txt
+more.txt
+multilingual_corpus.txt
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
